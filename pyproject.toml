@@ -1,0 +1,28 @@
+[project]
+name = "formularity"
+version = "0.1.0"
+description = "Python-based interactive formula management web app."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "nicegui>=1.4.0",
+    "dataclasses-json>=0.6.0",
+    "pywebview>=5.0",
+    "formularity-dag",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+formularity-dag = { path = "packages/formularity-dag", editable = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
