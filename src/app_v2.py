@@ -833,7 +833,7 @@ app.add_static_files('/static', str(Path(__file__).parent / 'static'))
 
 if __name__ in {'__main__', '__mp_main__'}:
     # Auto-load sample formula if it exists
-    sample_path = Path(__file__).parent / 'sample_grid_formula.py'
+    sample_path = Path(__file__).parent / 'sample_formula.py'
     if sample_path.exists():
         try:
             manager.load_module(sample_path)

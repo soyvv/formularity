@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "formularity-dag"
 version = "0.1.0"
-description = "A declarative Python framework for building computation DAGs"
+description = "A declarative Python library for building computation DAGs"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"

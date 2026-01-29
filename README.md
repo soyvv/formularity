@@ -122,7 +122,7 @@ The core DAG engine is available as a standalone package:
 ```bash
 pip install formularity-dag
 
-# With JSON serialization support
+# With JSON serialization support (recommended)
 pip install formularity-dag[json]
 ```
 
