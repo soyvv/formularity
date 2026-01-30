@@ -24,7 +24,7 @@ Formularity lets you define computation graphs declaratively in Python and visua
 
 ```bash
 # Clone the repository
-git clone https://github.com/zzk/formularity.git
+git clone https://github.com/soyvv/formularity.git
 cd formularity
 
 # Install dependencies with uv
@@ -133,9 +133,6 @@ See [packages/formularity-dag/README.md](packages/formularity-dag/README.md) for
 ```bash
 # Run the app in development mode
 uv run python src/app_v2.py
-
-# Run tests
-uv run pytest tests/
 ```
 
 ## License
